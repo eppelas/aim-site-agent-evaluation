@@ -1,0 +1,853 @@
+{
+  "counter": "106857835",
+  "generatedAt": "2026-12-09T19:12:48.495Z",
+  "range": {
+    "daily": "14daysAgo..yesterday",
+    "sources": "7daysAgo..yesterday"
+  },
+  "data": {
+    "daily": {
+      "query": [
+        "ym:s:date"
+      ],
+      "totals": [
+        848,
+        654,
+        1149
+      ],
+      "rows": [
+        {
+          "dims": [
+            "2026-11-25"
+          ],
+          "metrics": [
+            167,
+            157,
+            233
+          ]
+        },
+        {
+          "dims": [
+            "2026-11-26"
+          ],
+          "metrics": [
+            87,
+            80,
+            118
+          ]
+        },
+        {
+          "dims": [
+            "2026-11-27"
+          ],
+          "metrics": [
+            89,
+            82,
+            130
+          ]
+        },
+        {
+          "dims": [
+            "2026-11-28"
+          ],
+          "metrics": [
+            65,
+            54,
+            80
+          ]
+        },
+        {
+          "dims": [
+            "2026-11-29"
+          ],
+          "metrics": [
+            52,
+            48,
+            63
+          ]
+        },
+        {
+          "dims": [
+            "2026-11-30"
+          ],
+          "metrics": [
+            87,
+            80,
+            131
+          ]
+        },
+        {
+          "dims": [
+            "2026-12-01"
+          ],
+          "metrics": [
+            72,
+            66,
+            99
+          ]
+        },
+        {
+          "dims": [
+            "2026-12-02"
+          ],
+          "metrics": [
+            49,
+            45,
+            59
+          ]
+        },
+        {
+          "dims": [
+            "2026-12-03"
+          ],
+          "metrics": [
+            43,
+            40,
+            57
+          ]
+        },
+        {
+          "dims": [
+            "2026-12-04"
+          ],
+          "metrics": [
+            38,
+            35,
+            50
+          ]
+        },
+        {
+          "dims": [
+            "2026-12-05"
+          ],
+          "metrics": [
+            19,
+            17,
+            21
+          ]
+        },
+        {
+          "dims": [
+            "2026-12-06"
+          ],
+          "metrics": [
+            24,
+            21,
+            33
+          ]
+        },
+        {
+          "dims": [
+            "2026-12-07"
+          ],
+          "metrics": [
+            32,
+            28,
+            41
+          ]
+        },
+        {
+          "dims": [
+            "2026-12-08"
+          ],
+          "metrics": [
+            24,
+            22,
+            34
+          ]
+        }
+      ]
+    },
+    "sources": {
+      "query": [
+        "ym:s:lastTrafficSource",
+        "ym:s:lastSourceEngine"
+      ],
+      "totals": [
+        229,
+        173
+      ],
+      "rows": [
+        {
+          "dims": [
+            "Direct traffic",
+            null
+          ],
+          "metrics": [
+            129,
+            92
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            "aimindset.org"
+          ],
+          "metrics": [
+            43,
+            39
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            "f26.aimindset.org"
+          ],
+          "metrics": [
+            8,
+            7
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            null
+          ],
+          "metrics": [
+            6,
+            6
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            "ain4-harness.lab.aimindset.org"
+          ],
+          "metrics": [
+            6,
+            5
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            "apply.aimindset.org"
+          ],
+          "metrics": [
+            4,
+            4
+          ]
+        },
+        {
+          "dims": [
+            "Ad traffic",
+            "YouTube"
+          ],
+          "metrics": [
+            4,
+            2
+          ]
+        },
+        {
+          "dims": [
+            "Social network traffic",
+            "Facebook"
+          ],
+          "metrics": [
+            4,
+            3
+          ]
+        },
+        {
+          "dims": [
+            "Messenger traffic",
+            "Telegram"
+          ],
+          "metrics": [
+            3,
+            2
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            "ain4-room.aimindset.org"
+          ],
+          "metrics": [
+            2,
+            2
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            "my-2026.lab.aimindset.org"
+          ],
+          "metrics": [
+            2,
+            2
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            "selfdev.aimindset.org"
+          ],
+          "metrics": [
+            2,
+            2
+          ]
+        },
+        {
+          "dims": [
+            "Link traffic",
+            "tgstat.ru"
+          ],
+          "metrics": [
+            2,
+            1
+          ]
+        },
+        {
+          "dims": [
+            "Ad traffic",
+            "Instagram"
+          ],
+          "metrics": [
+            2,
+            2
+          ]
+        },
+        {
+          "dims": [
+            "Cached page traffic",
+            null
+          ],
+          "metrics": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    "utm": {
+      "query": [
+        "ym:s:lastUTMSource",
+        "ym:s:lastUTMMedium",
+        "ym:s:lastUTMCampaign"
+      ],
+      "totals": [
+        95
+      ],
+      "rows": [
+        {
+          "dims": [
+            "site",
+            "nav",
+            "main_about_aim"
+          ],
+          "metrics": [
+            21
+          ]
+        },
+        {
+          "dims": [
+            "telegram",
+            "post",
+            "ain4"
+          ],
+          "metrics": [
+            20
+          ]
+        },
+        {
+          "dims": [
+            "referrer",
+            "aim",
+            "start"
+          ],
+          "metrics": [
+            9
+          ]
+        },
+        {
+          "dims": [
+            "referrer",
+            "direct",
+            "start"
+          ],
+          "metrics": [
+            8
+          ]
+        },
+        {
+          "dims": [
+            "partner",
+            "referral",
+            "ain4"
+          ],
+          "metrics": [
+            6
+          ]
+        },
+        {
+          "dims": [
+            "referrer",
+            "search",
+            "start"
+          ],
+          "metrics": [
+            6
+          ]
+        },
+        {
+          "dims": [
+            "bot",
+            "message",
+            "ain4"
+          ],
+          "metrics": [
+            5
+          ]
+        },
+        {
+          "dims": [
+            "referrer",
+            "website",
+            "start"
+          ],
+          "metrics": [
+            4
+          ]
+        },
+        {
+          "dims": [
+            "website",
+            "button",
+            "ain4"
+          ],
+          "metrics": [
+            4
+          ]
+        },
+        {
+          "dims": [
+            "youtube",
+            "shorts",
+            "bio"
+          ],
+          "metrics": [
+            4
+          ]
+        },
+        {
+          "dims": [
+            "chatgpt.com",
+            null,
+            null
+          ],
+          "metrics": [
+            1
+          ]
+        },
+        {
+          "dims": [
+            "ig",
+            "bio",
+            "bio"
+          ],
+          "metrics": [
+            1
+          ]
+        },
+        {
+          "dims": [
+            "instagram",
+            "bio",
+            "ain4"
+          ],
+          "metrics": [
+            1
+          ]
+        },
+        {
+          "dims": [
+            "partner",
+            "barter",
+            "ain4"
+          ],
+          "metrics": [
+            1
+          ]
+        },
+        {
+          "dims": [
+            "site",
+            "nav",
+            "offer"
+          ],
+          "metrics": [
+            1
+          ]
+        }
+      ]
+    },
+    "goals": [
+      {
+        "id": 513550646,
+        "name": "Apply: клик на заявку",
+        "reaches7d": 23
+      },
+      {
+        "id": 513550663,
+        "name": "Scroll: 25%",
+        "reaches7d": 112
+      },
+      {
+        "id": 513550664,
+        "name": "Секция: программа",
+        "reaches7d": 825
+      },
+      {
+        "id": 513550665,
+        "name": "Терминал: команда",
+        "reaches7d": 0
+      },
+      {
+        "id": 513550666,
+        "name": "Тема: переключение",
+        "reaches7d": 0
+      },
+      {
+        "id": 513550667,
+        "name": "Slash-оверлей: открытие",
+        "reaches7d": 0
+      },
+      {
+        "id": 571788134,
+        "name": "Pay: contact entered",
+        "reaches7d": 0
+      },
+      {
+        "id": 571788135,
+        "name": "Pay: checkout clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 571788136,
+        "name": "Pay: provider redirected",
+        "reaches7d": 0
+      },
+      {
+        "id": 571788395,
+        "name": "Pay: error",
+        "reaches7d": 0
+      },
+      {
+        "id": 571788397,
+        "name": "AIN3: section engaged",
+        "reaches7d": 734
+      },
+      {
+        "id": 571788400,
+        "name": "AIN3: join clicked",
+        "reaches7d": 23
+      },
+      {
+        "id": 571788402,
+        "name": "AIN3: pricing viewed",
+        "reaches7d": 76
+      },
+      {
+        "id": 571788405,
+        "name": "AIN3: payment clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 571788409,
+        "name": "AIN3: team clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 571788414,
+        "name": "AIN3: role selected",
+        "reaches7d": 0
+      },
+      {
+        "id": 577641872,
+        "name": "AIN3: section viewed",
+        "reaches7d": 824
+      },
+      {
+        "id": 577641873,
+        "name": "AIN3: case list viewed",
+        "reaches7d": 56
+      },
+      {
+        "id": 577641877,
+        "name": "AIN3: case read 15s",
+        "reaches7d": 6
+      },
+      {
+        "id": 577641878,
+        "name": "AIN3: case read 30s",
+        "reaches7d": 2
+      },
+      {
+        "id": 577641882,
+        "name": "AIN3: CTA after case clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 577641883,
+        "name": "AIN3: pricing engaged 10s",
+        "reaches7d": 21
+      },
+      {
+        "id": 577641884,
+        "name": "AIN3: pricing primary clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 577641885,
+        "name": "AIN3: pricing team clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 577641888,
+        "name": "Pay: page loaded",
+        "reaches7d": 0
+      },
+      {
+        "id": 577641889,
+        "name": "Pay: completed",
+        "reaches7d": 0
+      },
+      {
+        "id": 577647358,
+        "name": "AIN3: interactive opened",
+        "reaches7d": 50
+      },
+      {
+        "id": 599119093,
+        "name": "Waitlist: input started",
+        "reaches7d": 0
+      },
+      {
+        "id": 599119094,
+        "name": "Waitlist: contact entered",
+        "reaches7d": 0
+      },
+      {
+        "id": 513806704,
+        "name": "Auto-goal: Open messenger",
+        "reaches7d": 9
+      },
+      {
+        "id": 514446026,
+        "name": "Auto-goal: Click through to social network",
+        "reaches7d": 2
+      },
+      {
+        "id": 518465178,
+        "name": "Auto-goal: Click on email",
+        "reaches7d": 0
+      },
+      {
+        "id": 571877634,
+        "name": "Autogoal: provided contact information",
+        "reaches7d": 0
+      },
+      {
+        "id": 575914419,
+        "name": "AIN3: role manually selected",
+        "reaches7d": 0
+      },
+      {
+        "id": 575914421,
+        "name": "AIN3: case filter clicked",
+        "reaches7d": 34
+      },
+      {
+        "id": 575914429,
+        "name": "AIN3: case more clicked",
+        "reaches7d": 5
+      },
+      {
+        "id": 575914431,
+        "name": "AIN3: case opened",
+        "reaches7d": 12
+      },
+      {
+        "id": 575914439,
+        "name": "AIN3: route step clicked",
+        "reaches7d": 15
+      },
+      {
+        "id": 575914443,
+        "name": "AIN3: route step dragged",
+        "reaches7d": 1
+      },
+      {
+        "id": 575914450,
+        "name": "AIN3: outcome role clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 575914459,
+        "name": "AIN3: schedule tile clicked",
+        "reaches7d": 16
+      },
+      {
+        "id": 575914465,
+        "name": "AIN3: schedule tile previewed",
+        "reaches7d": 81
+      },
+      {
+        "id": 575914471,
+        "name": "AIN3: assistant opened",
+        "reaches7d": 0
+      },
+      {
+        "id": 575914478,
+        "name": "AIN3: assistant control clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 575914479,
+        "name": "AIN3: assistant question submitted",
+        "reaches7d": 0
+      },
+      {
+        "id": 575914514,
+        "name": "AIN3: mobile menu clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 575914525,
+        "name": "AIN3: nav clicked",
+        "reaches7d": 70
+      },
+      {
+        "id": 575914533,
+        "name": "AIN3: link clicked",
+        "reaches7d": 99
+      },
+      {
+        "id": 575914538,
+        "name": "AIN3: lab link clicked",
+        "reaches7d": 24
+      },
+      {
+        "id": 575914547,
+        "name": "AIN3: CTA clicked",
+        "reaches7d": 32
+      },
+      {
+        "id": 575914573,
+        "name": "AIN3: FAQ opened",
+        "reaches7d": 28
+      },
+      {
+        "id": 575914586,
+        "name": "AIN3: testimonial opened",
+        "reaches7d": 2
+      },
+      {
+        "id": 575914589,
+        "name": "AIN3: speaker recordings opened",
+        "reaches7d": 0
+      },
+      {
+        "id": 575914606,
+        "name": "AIN3: program details opened",
+        "reaches7d": 8
+      },
+      {
+        "id": 599315492,
+        "name": "Auto-goal: Form submission",
+        "reaches7d": 0
+      },
+      {
+        "id": 680510014,
+        "name": "AIN4 — просмотр блока",
+        "reaches7d": 24
+      },
+      {
+        "id": 680510015,
+        "name": "AIN4 — возврат к блоку",
+        "reaches7d": 6
+      },
+      {
+        "id": 680510032,
+        "name": "AIN4 — нажатие CTA (не регистрация)",
+        "reaches7d": 0
+      },
+      {
+        "id": 680510049,
+        "name": "AIN4 — назначение карточки",
+        "reaches7d": 2
+      },
+      {
+        "id": 680510050,
+        "name": "AIN4 — сброс карточек",
+        "reaches7d": 0
+      },
+      {
+        "id": 680510051,
+        "name": "AIN4 — раскрытие подтверждения",
+        "reaches7d": 2
+      },
+      {
+        "id": 680510053,
+        "name": "AIN4 — последний наблюдаемый блок",
+        "reaches7d": 13
+      },
+      {
+        "id": 681334803,
+        "name": "AIN4 experiment: hero exposed",
+        "reaches7d": 0
+      },
+      {
+        "id": 681334804,
+        "name": "AIN4 experiment: enrollment bot clicked",
+        "reaches7d": 0
+      },
+      {
+        "id": 681336047,
+        "name": "ain4_speaker_disclosure",
+        "reaches7d": 13
+      },
+      {
+        "id": 681336048,
+        "name": "ain4_fit_selected",
+        "reaches7d": 11
+      },
+      {
+        "id": 681336050,
+        "name": "ain4_section_entered",
+        "reaches7d": 1067
+      },
+      {
+        "id": 681336051,
+        "name": "ain4_section_transition",
+        "reaches7d": 885
+      },
+      {
+        "id": 681336052,
+        "name": "ain4_section_time",
+        "reaches7d": 1986
+      },
+      {
+        "id": 681336053,
+        "name": "ain4_journey_checkpoint",
+        "reaches7d": 396
+      },
+      {
+        "id": 684489357,
+        "name": "fit_flip",
+        "reaches7d": 246
+      },
+      {
+        "id": 707086667,
+        "name": "AIN4: выбор элемента поддержки",
+        "reaches7d": 0
+      },
+      {
+        "id": 707086668,
+        "name": "AIN3: ещё отзывы",
+        "reaches7d": 0
+      }
+    ]
+  }
+}
